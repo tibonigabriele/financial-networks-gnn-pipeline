@@ -1,0 +1,9 @@
+numpy
+pandas
+yfinance
+networkx
+scikit-learn
+matplotlib
+
+torch
+torch-geometric

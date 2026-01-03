@@ -1,0 +1,106 @@
+# =========================
+# OS / Editors
+# =========================
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.vscode/
+.idea/
+
+# =========================
+# Python
+# =========================
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# Packaging / build
+build/
+dist/
+*.egg-info/
+.eggs/
+pip-wheel-metadata/
+
+# Logs
+*.log
+
+# =========================
+# Jupyter / IPython
+# =========================
+.ipynb_checkpoints/
+profile_default/
+.ipython/
+
+# Optional: keep notebooks clean (uncomment if you use it)
+# .nbstripout
+# *.nbstripout
+
+# =========================
+# Testing / coverage
+# =========================
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+.pytype/
+.tox/
+
+# =========================
+# Data & artifacts (pipeline outputs)
+# =========================
+# Raw and intermediate datasets (typically large / reproducible via scripts)
+historical_data/
+cleaned_data/
+data/raw/
+data/processed/
+data/interim/
+
+# Ignore all generated artifacts
+network_data/*
+centrality_data/
+results/
+
+# Allow versioned mini-sample outputs
+!network_data/samples/
+!network_data/samples/*
+
+# =========================
+# Figures / reports (optional)
+# =========================
+reports/figures/
+*.png
+*.jpg
+*.jpeg
+*.pdf
+
+# If you *do* want versioned figures, comment out the lines above and use:
+# reports/figures/
+
+# =========================
+# Torch / model checkpoints
+# =========================
+*.pt
+*.pth
+*.ckpt
+
+# =========================
+# Local config / secrets
+# =========================
+.env
+.env.*
+*.pem
+*.key
+
+# =========================
+# Temporary files
+# =========================
+tmp/
+temp/
